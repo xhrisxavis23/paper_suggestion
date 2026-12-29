@@ -1,18 +1,17 @@
 {
-  "last_run": "2026-12-28",
-  "ran_at": "2026-12-28T01:07:46.261738+00:00",
+  "last_run": "2026-12-29",
+  "ran_at": "2026-12-29T03:43:35.399678+00:00",
   "fetched_per_source": {
     "arxiv": 0,
-    "hf": 42,
+    "hf": 1,
     "openreview": 0,
-    "s2": 15,
+    "s2": 0,
     "journal": 0
   },
-  "total_fetched": 57,
+  "total_fetched": 1,
   "added_to_db": 1,
-  "total_in_rolling": 277698,
+  "total_in_rolling": 277699,
   "failures": [
-    "hf:2026-12-28:HTTPError: 400 Client Error: Bad Request for url: https://huggingface.co/api/daily_papers?date=2026-12-28",
     "openreview:dblp.org/conf/ICLR/2023:HTTPError: 403 Client Error: Forbidden for url: https://api2.openreview.net/notes?content.venueid=dblp.org%2Fconf%2FICLR%2F2023&limit=1000&offset=0&details=replyCount",
     "openreview:ICLR.cc/2024/Conference:HTTPError: 403 Client Error: Forbidden for url: https://api2.openreview.net/notes?content.venueid=ICLR.cc%2F2024%2FConference&limit=1000&offset=0&details=replyCount",
     "openreview:ICLR.cc/2025/Conference:HTTPError: 403 Client Error: Forbidden for url: https://api2.openreview.net/notes?content.venueid=ICLR.cc%2F2025%2FConference&limit=1000&offset=0&details=replyCount",
@@ -74,13 +73,14 @@
     "s2:NeurIPS:rate-limited (429)",
     "s2:ICML:rate-limited (429)",
     "s2:ICLR:rate-limited (429)",
+    "s2:CVPR:rate-limited (429)",
     "s2:KDD:rate-limited (429)",
     "s2:SIGMOD:rate-limited (429)",
     "s2:VLDB:rate-limited (429)",
-    "openalex:IEEE Trans. Industrial Informatics:HTTPError: 401 Client Error: Unauthorized for url: https://api.openalex.org/works?filter=primary_location.source.issn%3A1551-3203%2Cfrom_publication_date%3A2022-11-19%2Cto_publication_date%3A2026-12-28%2Ctype%3Aarticle%7Creview%2Cis_paratext%3Afalse&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cauthorships%2Cabstract_inverted_index%2Cprimary_location%2Copen_access&per-page=50&cursor=IlsxNzg1OTc0NDAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c3MTk3MDEzNTM0J10gICMgbGVhbiBmb2xkZWQi&sort=publication_date%3Adesc",
-    "openalex:Expert Systems with Applications:HTTPError: 401 Client Error: Unauthorized for url: https://api.openalex.org/works?filter=primary_location.source.issn%3A0957-4174%2Cfrom_publication_date%3A2022-11-19%2Cto_publication_date%3A2026-12-28%2Ctype%3Aarticle%7Creview%2Cis_paratext%3Afalse&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cauthorships%2Cabstract_inverted_index%2Cprimary_location%2Copen_access&per-page=50&cursor=IlsxNzk3NDY1NjAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c3MjUyNjg5MTUxJ10gICMgbGVhbiBmb2xkZWQi&sort=publication_date%3Adesc",
-    "openalex:Journal of Financial Data Science:HTTPError: 401 Client Error: Unauthorized for url: https://api.openalex.org/works?filter=primary_location.source.issn%3A2640-3943%2Cfrom_publication_date%3A2022-11-19%2Cto_publication_date%3A2026-12-28%2Ctype%3Aarticle%7Creview%2Cis_paratext%3Afalse&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cauthorships%2Cabstract_inverted_index%2Cprimary_location%2Copen_access&per-page=50&cursor=IlsxNzUzOTIwMDAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c0NDEyODM5MjU3J10gICMgbGVhbiBmb2xkZWQi&sort=publication_date%3Adesc",
-    "openalex:Quantitative Finance:HTTPError: 401 Client Error: Unauthorized for url: https://api.openalex.org/works?filter=primary_location.source.issn%3A1469-7688%2Cfrom_publication_date%3A2022-11-19%2Cto_publication_date%3A2026-12-28%2Ctype%3Aarticle%7Creview%2Cis_paratext%3Afalse&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cauthorships%2Cabstract_inverted_index%2Cprimary_location%2Copen_access&per-page=50&cursor=IlsxNzg1MTk2ODAwMDAwLCA5OC4wLCAzLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzcxNzE1NDY5MTUnXSAgIyBsZWFuIGZvbGRlZCI%3D&sort=publication_date%3Adesc",
-    "openalex:Decision Support Systems:HTTPError: 401 Client Error: Unauthorized for url: https://api.openalex.org/works?filter=primary_location.source.issn%3A0167-9236%2Cfrom_publication_date%3A2022-11-19%2Cto_publication_date%3A2026-12-28%2Ctype%3Aarticle%7Creview%2Cis_paratext%3Afalse&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cauthorships%2Cabstract_inverted_index%2Cprimary_location%2Copen_access&per-page=50&cursor=IlsxNzg2MzIwMDAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c3MjAyMDQ2MDA1J10gICMgbGVhbiBmb2xkZWQi&sort=publication_date%3Adesc"
+    "openalex:IEEE Trans. Industrial Informatics:HTTPError: 401 Client Error: Unauthorized for url: https://api.openalex.org/works?filter=primary_location.source.issn%3A1551-3203%2Cfrom_publication_date%3A2022-11-20%2Cto_publication_date%3A2026-12-29%2Ctype%3Aarticle%7Creview%2Cis_paratext%3Afalse&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cauthorships%2Cabstract_inverted_index%2Cprimary_location%2Copen_access&per-page=50&cursor=IlsxNzg1OTc0NDAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c3MTk3MDEzNTM0J10gICMgbGVhbiBmb2xkZWQi&sort=publication_date%3Adesc",
+    "openalex:Expert Systems with Applications:HTTPError: 401 Client Error: Unauthorized for url: https://api.openalex.org/works?filter=primary_location.source.issn%3A0957-4174%2Cfrom_publication_date%3A2022-11-20%2Cto_publication_date%3A2026-12-29%2Ctype%3Aarticle%7Creview%2Cis_paratext%3Afalse&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cauthorships%2Cabstract_inverted_index%2Cprimary_location%2Copen_access&per-page=50&cursor=IlsxNzk3NDY1NjAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c3MjUyNjg5MTUxJ10gICMgbGVhbiBmb2xkZWQi&sort=publication_date%3Adesc",
+    "openalex:Journal of Financial Data Science:HTTPError: 401 Client Error: Unauthorized for url: https://api.openalex.org/works?filter=primary_location.source.issn%3A2640-3943%2Cfrom_publication_date%3A2022-11-20%2Cto_publication_date%3A2026-12-29%2Ctype%3Aarticle%7Creview%2Cis_paratext%3Afalse&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cauthorships%2Cabstract_inverted_index%2Cprimary_location%2Copen_access&per-page=50&cursor=IlsxNzUzOTIwMDAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c0NDEyODM5MjU3J10gICMgbGVhbiBmb2xkZWQi&sort=publication_date%3Adesc",
+    "openalex:Quantitative Finance:HTTPError: 401 Client Error: Unauthorized for url: https://api.openalex.org/works?filter=primary_location.source.issn%3A1469-7688%2Cfrom_publication_date%3A2022-11-20%2Cto_publication_date%3A2026-12-29%2Ctype%3Aarticle%7Creview%2Cis_paratext%3Afalse&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cauthorships%2Cabstract_inverted_index%2Cprimary_location%2Copen_access&per-page=50&cursor=IlsxNzg1MTk2ODAwMDAwLCA5OC4wLCAzLCAnaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzcxNzE1NDY5MTUnXSAgIyBsZWFuIGZvbGRlZCI%3D&sort=publication_date%3Adesc",
+    "openalex:Decision Support Systems:HTTPError: 401 Client Error: Unauthorized for url: https://api.openalex.org/works?filter=primary_location.source.issn%3A0167-9236%2Cfrom_publication_date%3A2022-11-20%2Cto_publication_date%3A2026-12-29%2Ctype%3Aarticle%7Creview%2Cis_paratext%3Afalse&select=id%2Cdoi%2Ctitle%2Cpublication_date%2Cauthorships%2Cabstract_inverted_index%2Cprimary_location%2Copen_access&per-page=50&cursor=IlsxNzg2MzIwMDAwMDAwLCAnLUluZmluaXR5JywgMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c3MjAyMDQ2MDA1J10gICMgbGVhbiBmb2xkZWQi&sort=publication_date%3Adesc"
   ]
 }
